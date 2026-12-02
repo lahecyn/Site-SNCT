@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FNSG – Friday Night Science Girls</title>
+<link rel="stylesheet" href="css.css">
+<meta name="description" content="Site em homenagem a Katia Krafft, Sônia Guimarães e Carol Shaw, com jogo de ritmo inspirado em Friday Night Funkin'. SNCT 2026 – IFPI Campus Floriano.">
+<style>
+
+</style>
+</head>
+<body>
+
+ <!--img class="banner_pixel" src="imagens/pixel.png" alt="23ª SNCT – Semana Nacional de Ciência e Tecnologia · Ciência Delas"-->
+<header class="nav">
+  <div class="container">
+    <a class="logo" href="#topo">FNSG <b>·</b> Science Girls</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <ul id="menu">
+      <li><a href="#projeto">O projeto</a></li>
+      <li><a href="#cientistas">Cientistas</a></li>
+      <li><a href="#jogo">O jogo</a></li>
+      <li><a href="#equipe">Equipe</a></li>
+      <li><a href="#referencias">Referências</a></li>
+      <li><a class="jogar" href="index.html">▶ Jogar</a></li>
+    </ul>
+  </div>
+</header>
+<div class="faixa"></div>
+
+<!-- HERO -->
+<div class="hero" id="topo">
+  <div class="container">
+    <div>
+      <span class="selo">23ª SNCT · Ciência Delas</span>
+      <h1>Friday Night <span>Science</span> Girls</h1>
+      <p>Um site e um jogo de ritmo para conhecer a trajetória de <strong>Katia Krafft</strong>, <strong>Sônia Guimarães</strong> e <strong>Carol Shaw</strong>: mulheres que mudaram a geologia, a física e a computação.</p>
+      <div class="botoes">
+        <a class="btn prim" href="index.html">▶ Jogar agora</a>
+        <a class="btn sec" href="#cientistas">Conhecer as cientistas</a>
+      </div>
+    </div>
+    <div class="hero-trio">
+      <img class="hero-foto sonia" src="imagens/Sonia.webp" alt="Sônia Guimarães">
+      <img class="hero-foto katia" src="imagens/katia_kraft.jpg" alt="Katia Krafft" style="object-position:50% 30%">
+      <img class="hero-foto carol" src="imagens/carol_shaw.jpg" alt="Carol Shaw" style="object-position:center">
+    </div>
+  </div>
+</div>
+<div class="faixa"></div>
+
+<main>
+<!-- PROJETO -->
+<section id="projeto">
+  <div class="container">
+    <div class="titulo rev"><h2>O projeto</h2><p>Tecnologia, desenvolvimento web e gamificação a serviço do reconhecimento feminino na ciência.</p></div>
+    <div class="grid-2">
+      <div class="rev">
+        <div class="card">
+          <h3 style="margin-bottom:10px">Por que este projeto?</h3>
+          <p>A presença das mulheres no avanço da ciência e da tecnologia é marcada por contribuições fundamentais que, muitas vezes, foram pouco reconhecidas.</p>
+          <p style="margin-top:10px">Com o tema <strong>“Mulheres na Ciência”</strong>, o <strong>Friday Night Science Girls (FNSG)</strong> reúne tecnologia, desenvolvimento web e gamificação para apresentar as trajetórias das três cientistas e aproximar o público jovem de conhecimentos de geologia, física e ciência da computação, por meio de um site informativo integrado a um jogo de ritmo inspirado em <em>Friday Night Funkin’</em>.</p>
+          <div class="chips">
+            <span class="chip html">HTML</span><span class="chip css">CSS</span><span class="chip js">JavaScript</span><span class="chip git">GitHub</span>
+          </div>
+        </div>
+        <div class="dest"><strong>Como foi feito:</strong> pesquisa bibliográfica e documental, seleção e organização do conteúdo, desenvolvimento com HTML (estrutura), CSS (visual) e JavaScript (interações), testes, ajustes e publicação no GitHub.</div>
+      </div>
+      <div class="rev">
+        <img class="poster" src="imagens/banner snct.pptx.jpg" alt="Pôster do projeto FNSG apresentado na 23ª SNCT" id="posterImg">
+        <p style="text-align:center;color:var(--suave);font-size:.85rem;margin-top:8px">Pôster apresentado na SNCT · clique para ampliar</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CIENTISTAS -->
+<section id="cientistas">
+  <div class="container">
+    <div class="titulo rev"><h2>As cientistas</h2><p>Três histórias, três áreas do conhecimento, um mesmo legado de curiosidade e coragem.</p></div>
+
+    <!-- SÔNIA -->
+    <article class="cient sonia rev" id="sonia">
+      <div class="cient-img">
+        <figure class="foto-real"><img src="imagens/Sonia.webp" alt="Retrato de Sônia Guimarães" style="object-position:top"><figcaption>Foto: Sônia Guimarães</figcaption></figure>
+      </div>
+      <div>
+        <span class="area">Física · Brasil</span>
+        <h3>Sônia Guimarães</h3>
+        <p class="anos">Nascida em 1957 · Cruzeiro (SP)</p>
+        <p>Reconhecida como a primeira mulher negra brasileira a obter doutorado em Física, Sônia Guimarães fez o doutorado na Universidade de Manchester, na Inglaterra.</p>
+        <p>Professora do ITA (Instituto Tecnológico de Aeronáutica), em São José dos Campos, pesquisa materiais semicondutores e sensores de radiação infravermelha, e incentiva meninas e jovens negros a seguirem carreira na ciência.</p>
+        <h4>Trajetória</h4>
+        <ul class="linha">
+          <li><b>1957</b> – nasce em Cruzeiro, interior de São Paulo.</li>
+          <li><b>Doutorado</b> – estuda Física na Universidade de Manchester (Inglaterra).</li>
+          <li><b>Docência e pesquisa</b> – leciona e pesquisa no ITA, com foco em dispositivos semicondutores e detectores infravermelhos.</li>
+          <li><b>Incentivo</b> – atua para ampliar a presença de meninas e jovens negros na ciência.</li>
+        </ul>
+        <div class="curio"><strong>💡 Curiosidade</strong>Sensores infravermelhos, área em que ela pesquisa, estão presentes em equipamentos de visão noturna, termômetros e sistemas de monitoramento.</div>
+        <a class="btn" href="index.html">🎵 Jogar a Semana 1 · Infravermelho</a>
+      </div>
+    </article>
+
+    <!-- KATIA -->
+    <article class="cient katia rev" id="katia">
+      <div class="cient-img">
+        <figure class="foto-real"><img src="imagens/katia_kraft.jpg" alt="Retrato de Katia Krafft" style="object-position:50% 30%"><figcaption>Foto: Katia Krafft</figcaption></figure>
+      </div>
+      <div>
+        <span class="area">Vulcanologia · França</span>
+        <h3>Katia Krafft</h3>
+        <p class="anos">1942 – 1991</p>
+        <p>Katia Krafft foi uma vulcanóloga francesa que dedicou a vida a estudar vulcões ao lado do marido, Maurice Krafft. O casal viajava pelo mundo para observar erupções de perto.</p>
+        <p>Os dois registraram erupções em fotos e vídeos de grande qualidade, o que ajudou a divulgar ao público os riscos dos vulcões e a ciência por trás deles.</p>
+        <h4>Trajetória</h4>
+        <ul class="linha">
+          <li><b>1942</b> – nasce na França.</li>
+          <li><b>Expedições</b> – percorre o mundo com Maurice observando erupções de perto.</li>
+          <li><b>Divulgação</b> – fotos e vídeos de alta qualidade aproximam o público da vulcanologia.</li>
+          <li><b>1991</b> – falece durante uma erupção do Monte Unzen, no Japão.</li>
+        </ul>
+        <div class="curio"><strong>💡 Curiosidade</strong>As imagens do casal ainda são usadas em documentários e em aulas sobre vulcanologia.</div>
+        <a class="btn" href="index.html">🌋 Jogar a Semana 2 · Magma</a>
+      </div>
+    </article>
+
+    <!-- CAROL -->
+    <article class="cient carol rev" id="carol">
+      <div class="cient-img">
+        <figure class="foto-real"><img src="imagens/carol_shaw.jpg" alt="Retrato de Carol Shaw" style="object-position:center"><figcaption>Foto: Carol Shaw</figcaption></figure>
+      </div>
+      <div>
+        <span class="area">Computação · EUA</span>
+        <h3>Carol Shaw</h3>
+        <p class="anos">Nascida em 1955 · Estados Unidos</p>
+        <p>Carol Shaw estudou em Berkeley e Stanford e é frequentemente citada como a primeira mulher a atuar como designer e programadora profissional de videogames.</p>
+        <p>Trabalhou na Atari, onde criou o <em>3-D Tic-Tac-Toe</em> para o Atari 2600, e depois na Activision, onde fez o <em>River Raid</em> (1982), um dos jogos de maior sucesso daquela época.</p>
+        <h4>Trajetória</h4>
+        <ul class="linha">
+          <li><b>1955</b> – nasce nos Estados Unidos.</li>
+          <li><b>Formação</b> – estuda em Berkeley e Stanford.</li>
+          <li><b>Atari</b> – cria o 3-D Tic-Tac-Toe para o Atari 2600.</li>
+          <li><b>1982</b> – lança o River Raid pela Activision.</li>
+          <li><b>2017</b> – recebe o prêmio Industry Icon pelas contribuições ao design de jogos.</li>
+        </ul>
+        <div class="curio"><strong>💡 Curiosidade</strong>Você está jogando um jogo… e ela ajudou a inventar a profissão de quem faz jogos. Programação também é ciência!</div>
+        <a class="btn" href="index.html">🕹️ Jogar a Semana 3 · Pixel</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- JOGO -->
+<section id="jogo">
+  <div class="container">
+    <div class="titulo rev"><h2>O jogo</h2><p>Siga o ritmo, acerte as setas e descubra a história de cada cientista ao final de cada semana.</p></div>
+    <div class="teclas rev" aria-hidden="true"><div class="tecla">←</div><div class="tecla">↓</div><div class="tecla">↑</div><div class="tecla">→</div></div>
+    <div class="passos rev">
+      <div class="passo"><div class="n">1</div><h3>Escolha a semana</h3><p>Cada semana é dedicada a uma cientista, com música, fundo e dificuldade próprios.</p></div>
+      <div class="passo"><div class="n">2</div><h3>Acompanhe o ritmo</h3><p>No modo solo, o oponente toca primeiro e depois é a sua vez. No multiplayer, dois jogam juntos.</p></div>
+      <div class="passo"><div class="n">3</div><h3>Aprenda ao vencer</h3><p>Ao terminar a semana, aparece a biografia e uma curiosidade sobre a cientista.</p></div>
+    </div>
+    <div class="centro rev"><a class="btn prim" href="index.html">▶ Abrir o jogo</a></div>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section id="equipe">
+  <div class="container">
+    <div class="titulo rev"><h2>Equipe</h2><p>Discentes do curso Técnico em Informática do IFPI – Campus Floriano e seu orientador.</p></div>
+    <div class="equipe">
+      <div class="card pessoa rev"><div class="foto" style="background:var(--magenta)">G</div><strong>Gabriel F. T. Assunção</strong><br><small>Discente</small></div>
+      <div class="card pessoa rev"><div class="foto" style="background:var(--laranja)">L</div><strong>Lahecyo F. S. Filho</strong><br><small>Discente</small></div>
+      <div class="card pessoa rev"><div class="foto" style="background:#7a9e1f">M</div><strong>Mateus S. Siqueira</strong><br><small>Discente</small></div>
+      <div class="card pessoa rev"><div class="foto" style="background:var(--azul)">J</div><strong>João Gabriel S. Xavier</strong><br><small>Discente</small></div>
+      <div class="card pessoa rev"><div class="foto" style="background:var(--roxo-claro)">H</div><strong>Henrique Gabriel S. Soares</strong><br><small>Discente</small></div>
+      <div class="card pessoa orient rev"><div class="foto" style="background:var(--roxo)">R</div><strong>Robson P. Borges</strong><br><small>Orientador · docente do IFPI</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- REFERÊNCIAS -->
+<section id="referencias" style="padding-top:0">
+  <div class="container">
+    <div class="titulo rev"><h2>Referências</h2></div>
+    <ul class="refs">
+      <li class="rev">ASSOCIATION FOR COMPUTING MACHINERY (ACM). <em>Carol Shaw: Industry Icon Award and Game Design Contributions.</em> ACM History of Computing, 2017.</li>
+      <li class="rev">KRAFFT, Katia; KRAFFT, Maurice. <em>Volcanoes: Earth’s Inner Fire.</em> New York: Harry N. Abrams, 1993.</li>
+      <li class="rev">GUIMARÃES, Sonia. <em>Ensino de Física e Dispositivos Semicondutores.</em> Instituto Tecnológico de Aeronáutica (ITA), São José dos Campos.</li>
+      <li class="rev">SILVA, Jaqueline Goes de et al. <em>Genomic characterisation of a novel coronavirus in Brazil.</em> IMT-USP / CADDE Centre, 2020.</li>
+      <li class="rev">NINJA MUMBLE; KAWAI SPRITE; PHANTOMARCADE. <em>Friday Night Funkin’</em> (Open Source Game Engine and Architecture). GitHub Repository, 2020.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<div class="faixa"></div>
+<footer>
+  <div class="container">
+    <strong>FNSG · Friday Night Science Girls</strong>
+    <p>23ª Semana Nacional de Ciência e Tecnologia · Ciência Delas</p>
+    <p>Instituto Federal do Piauí · Campus Floriano</p>
+  </div>
+</footer>
+
+<div id="lb" role="dialog" aria-label="Pôster ampliado"><img src="imagens/banner snct.pptx.jpg" alt="Pôster do projeto FNSG"></div>
+
+<script>
+// Menu mobile
+const btn = document.getElementById('menuBtn'), menu = document.getElementById('menu');
+btn.addEventListener('click', () => {
+  const aberto = menu.classList.toggle('aberto');
+  btn.setAttribute('aria-expanded', aberto);
+});
+menu.addEventListener('click', e => { if (e.target.tagName === 'A') { menu.classList.remove('aberto'); btn.setAttribute('aria-expanded', false); } });
+
+// Revelar ao rolar
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.rev').forEach(el => io.observe(el));
+
+// Link ativo no menu
+const links = [...document.querySelectorAll('#menu a[href^="#"]')];
+const secoes = links.map(a => document.querySelector(a.getAttribute('href')));
+const so = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) links.forEach(a => a.classList.toggle('ativo', a.getAttribute('href') === '#' + e.target.id));
+}), { rootMargin: '-45% 0px -50% 0px' });
+secoes.forEach(s => s && so.observe(s));
+
+// Lightbox do pôster
+const lb = document.getElementById('lb');
+document.getElementById('posterImg').addEventListener('click', () => lb.classList.add('on'));
+lb.addEventListener('click', () => lb.classList.remove('on'));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+</script>
+</body>
+</html>
